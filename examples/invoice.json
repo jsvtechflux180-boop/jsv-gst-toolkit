@@ -1,0 +1,8 @@
+{
+  "mode": "intra-state",
+  "lines": [
+    {"id":"SKU-A","quantity":"2","unitPrice":"500.00","rate":"18","discountPercent":"10"},
+    {"id":"SKU-B","quantity":"1.5000","unitPrice":"105.00","rate":"5","priceIncludesTax":true},
+    {"id":"SKU-C","quantity":"1","unitPrice":"50.00","rate":"0"}
+  ]
+}
